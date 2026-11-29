@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Sarga &amp; Shloka — Telugu Ramayana, Mahabharata, Gita &amp; Upanishads</title>
+    <link>https://www.youtube.com/@sargaandshloka</link>
+    <language>te</language>
+    <copyright>© 2026 Sarga &amp; Shloka</copyright>
+    <lastBuildDate>Sun, 29 Nov 2026 09:45:16 +0000</lastBuildDate>
+    <atom:link href="https://learnwithdheeraj.github.io/sarga-and-shloka-podcast/podcast.xml" rel="self" type="application/rss+xml" />
+    <description>Soulful 9-minute primary-source Indian wisdom episodes in warm classical Telugu — straight from the 4 Vedas, 11 Principal Upanishads, Valmiki Ramayana, Vyasa Mahabharata, Bhagavad Gita, 18 Mahapuranas, Yoga Vasishtha, and Telugu Bhakti classics — paired with relatable everyday-life reflections for peace, clarity, and dharma.</description>
+    <itunes:subtitle>Authentic primary-source Indian wisdom in Telugu — chapter &amp; verse for everyday life.</itunes:subtitle>
+    <itunes:author>Sarga &amp; Shloka</itunes:author>
+    <itunes:summary>Soulful 9-minute primary-source Indian wisdom episodes in warm classical Telugu — straight from the 4 Vedas, 11 Principal Upanishads, Valmiki Ramayana, Vyasa Mahabharata, Bhagavad Gita, 18 Mahapuranas, Yoga Vasishtha, and Telugu Bhakti classics — paired with relatable everyday-life reflections for peace, clarity, and dharma.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Sarga &amp; Shloka</itunes:name>
+      <itunes:email>sai.sreedheeraj@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://learnwithdheeraj.github.io/sarga-and-shloka-podcast/cover_3000x3000.jpg" />
+    <image>
+      <url>https://learnwithdheeraj.github.io/sarga-and-shloka-podcast/cover_3000x3000.jpg</url>
+      <title>Sarga &amp; Shloka — Telugu Ramayana, Mahabharata, Gita &amp; Upanishads</title>
+      <link>https://www.youtube.com/@sargaandshloka</link>
+    </image>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Hinduism" />
+    </itunes:category>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy" />
+    </itunes:category>
+
+  </channel>
+</rss>
